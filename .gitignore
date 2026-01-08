@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+ven/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (keep the structure but ignore large data)
+data/*.csv
+!data/.gitkeep
+
+# Output files (regenerated)
+output/*.html
+output/*.png
+output/*.jpg
+output/*.pdf
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
